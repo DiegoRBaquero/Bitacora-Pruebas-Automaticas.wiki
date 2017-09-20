@@ -1,8 +1,8 @@
 # Instrucciones pruebas cruzadas 1
 Estas son las instrucciones necesarias para realizar las pruebas cruzadas
 
-## Ghost
-Realizar la instalación con la guía: https://docs.ghost.org/v1.0.0/docs/install-local
+## Ghost
+- Realizar la instalación con la guía: https://docs.ghost.org/v1.0.0/docs/install-local
 
 ## Quill (Android)
 - Realizar la instalación de un blog en producción: https://docs.ghost.org/v1.0.0/docs/install
